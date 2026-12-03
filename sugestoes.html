@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sugestões - Trilha de Saberes</title>
+    <link rel="stylesheet" href="css/estilo.css">
+</head
+<body>
+    <header>
+        <h1>Trilha de Saberes</h1>
+        <p>Participe e ajude nosso projeto!</p>
+    </header>
+
+    <nav>
+        <a href="index.html">Início</a>
+        <a href="materiais.html">Materiais</a>
+        <a href="sobre.html">Sobre</a>
+        <a href="sugestoes.html">Sugestões</a>
+    </nav>
+
+    <main>
+        <h2>Envie sua sugestão</h2>
+
+        <p>
+            Conhece algum material gratuito que pode ajudar
+            outros estudantes? Compartilhe conosco!
+        </p>
+
+        <form id="formSugestao">
+
+            <label for="nome">Nome:</label><br>
+            <input type="text" id="nome" name="nome" required>
+            <br><br>
+
+            <label for="email">E-mail:</label><br>
+            <input type="email" id="email" name="email" required>
+            <br><br>
+
+            <label for="mensagem">Sua sugestão:</label><br>
+            <textarea id="mensagem" name="mensagem" required></textarea>
+            <br><br>
+
+            <button type="submit">Enviar sugestão</button>
+
+        </form>
+    </main>
+
+    <footer>
+        <p>Trilha de Saberes - Educação para todos</p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    
+<script src="js/supabase.js"></script>
+
+<script src="js/script.js"></script>
+</body>
+</html>
